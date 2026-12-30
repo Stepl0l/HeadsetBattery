@@ -2,6 +2,10 @@
 
 A small Windows tray app that shows the battery level of a SteelSeries Arctis Pro Wireless headset.
 
+![HeadsetBattery's menu, its tray icon and a battery reading](screenshot.png)
+
+The menu, tray icon and reading, enlarged and placed together.
+
 ## Features
 
 - Shows the battery level in the system tray, in 25% steps (that's all the headset reports)
